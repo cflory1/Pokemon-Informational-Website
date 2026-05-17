@@ -1,0 +1,341 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgb(189, 25, 25);
+    border: 5px solid black;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    margin-bottom: 20px;
+    max-height: 125px;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.navbarleft, .navbarright, .navbarlogo {
+    display: flex;
+    align-items: center;
+}
+
+.navbarleft ul, .navbarright ul {
+    display: flex;
+    margin-top: -40px;
+    padding: 0;
+    list-style: none;
+    gap: 3rem; 
+}
+
+.navbarlogo {
+    flex-shrink: 0;
+    margin-top: -25px;
+}
+
+nav ul li a {
+    color: white;
+    padding: 10px 15px;
+    font-size: 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    display: block;
+}
+
+footer
+ {
+    color: white;
+    background-color: black;
+    padding: 10px 0;
+    text-align: center;
+}
+#wrapper
+ {
+    margin: auto;
+
+    max-width: 960px;
+    width: 960px;
+
+    padding-right: 10px;
+    padding-left: 10px;
+
+    text-align: center;
+    flex: 1;
+}
+
+body
+ {
+    font-family: sans-serif, Arial;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(rgb(189, 25, 25), white);
+}
+
+@media screen and (max-width: 1024px)
+{
+    .pokemon, .locations {
+    flex-wrap: wrap;
+    gap: 2rem;
+    }
+
+    .navbarleft ul, .navbarright ul {
+    gap: 1.5rem;
+    }
+
+    #wrapper {
+    width: 90%;
+    max-width: none;
+    }
+}
+
+@media screen and (max-width: 600px) 
+{
+    nav {
+    flex-direction: column;
+    padding: 10px;
+    max-height: none;
+    }
+
+    .navbarleft ul, .navbarright ul {
+    flex-direction: column;
+    margin-top: 0;
+    gap: 1rem;
+    }
+
+    .pokemon, .locations {
+    flex-direction: column;
+    gap: 2rem;
+    }
+
+    .regionleft, .regionright {
+    width: 100%;
+    float: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    }
+
+    .imgborder {
+    height: auto;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    }
+
+    #wrapper 
+    {
+    width: 95%;
+    }
+}
+
+.regions 
+{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  box-sizing: border-box;
+}
+
+
+.regions > div 
+{
+  box-sizing: border-box;
+  width: 48%;
+  vertical-align: top;
+}
+
+h2
+{
+    padding-top: 100px;
+    font-weight: bold;
+    color: white;
+}
+
+h3
+{
+    font-weight: bold;
+    color: white;
+}
+
+.regionh3
+{
+    text-decoration: underline;
+}
+
+
+
+.pokemon
+{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 3rem;
+    
+}
+
+.pokemonitem
+{
+    text-align: center;
+}
+
+.locations
+{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 6rem;
+}
+
+.locationsitem
+{
+    text-align: center;
+}
+
+.regionleft
+{
+    padding: 0;
+    margin: 0;
+    float: left;
+}
+
+.regionright
+{
+    padding: 0;
+    margin: 0;
+    float: right;
+}
+
+.regionleft p
+{
+    text-align: center;
+    margin: 10px auto;
+    max-width: 300px;
+}
+
+.regionright p
+{
+    text-align: center;
+    margin: 10px auto;
+    max-width: 300px;
+}
+
+.regionleft img, .regionright img 
+{
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.imgborder
+{
+    display: block;
+    border: 3px solid black;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+p
+{
+    font-size: 18px;
+}
+
+fieldset
+{
+  border: 2px solid white;
+  border-radius: 10px;
+}
+legend 
+{
+  color: black;
+  font-weight: bold;
+}
+
+input, textarea 
+{
+  width: 90%;
+  padding: 0.5rem;
+  border: 2px solid rgb(189, 25, 25);
+  border-radius: 8px;
+  margin-top: 5px;
+  font-family: inherit;
+}
+
+
+#fire
+{
+    color: #FF4500;
+}
+
+#water
+{
+    color: #1E90FF;
+}
+
+#grass
+{
+    color: #32CD32;
+}
+
+#mew 
+{
+  color: #F8C8DC;
+}
+
+#mewtwo 
+{
+  color: #F95587; 
+}
+
+#kanto
+{
+    color: #BD1919;
+}
+
+#johto {
+    color: #FFD700;
+}
+
+#hoenn {
+    color: #FF69B4;
+}
+
+#sinnoh {
+    color: #C0C0C0;
+}
+
+#hooh {
+    color: gold;
+}
+
+#lugia {
+    color: silver;
+}
+
+#kyogre
+{
+    color: #0F52BA;
+}
+
+#groudon
+{
+    color: #E0115F;
+}
+
+#dialga 
+{
+    color: #B9F2FF;
+}
+
+#palkia
+ {
+    color: #FDEEF4;
+ }
